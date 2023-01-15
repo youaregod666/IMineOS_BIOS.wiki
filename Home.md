@@ -1,1 +1,3 @@
-Welcome to the IMineOS_BIOS wiki!
+Welcome to the IMineOS wiki!
+ Info about IMineOS
+* 
